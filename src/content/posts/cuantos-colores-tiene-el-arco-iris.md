@@ -5,10 +5,10 @@ category: reflexiones
 categoryLabel: Reflexiones
 date: 2026-11-29
 dateLabel: 29 nov 2026
-image: ""
-imageAlt: ""
+image: "/img/pirahan-arco-iris-amazonas.webp"
+imageAlt: "Un joven contempla un arco iris sobre un río de la selva amazónica (imagen generada por IA)"
 tags: ["lenguaje", "pirahã", "arco iris", "ciencia"]
-featured: false
+featured: true
 ---
 
 *Publiqué este artículo originalmente en mi blog wikijuanan.com el 7 de mayo de 2007.*
