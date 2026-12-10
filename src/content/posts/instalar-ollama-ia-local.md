@@ -74,7 +74,7 @@ Esto deja el servicio corriendo en segundo plano cada vez que enciendes el Mac.
 
 Desde 2024 Ollama tiene instalador nativo de Windows.
 
-1. Entra en [ollama.com/download/windows](https://ollama.com/download/windows) y descarga `OllamaSetup.exe`.
+1. Entra en [ollama.com/download/windows](https://ollama.com/download/windows) y descarga `OllamaSetup.exe`. Está un poco escondido en el enlace "Download manually". También puedes instalarlo con el comando que te sugiere desde PowerShell.
 2. Ejecuta el instalador y sigue los pasos.
 3. Al terminar, Ollama queda corriendo como servicio en segundo plano. Verás su icono en la bandeja del sistema, junto al reloj.
 
