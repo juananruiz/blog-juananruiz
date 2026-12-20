@@ -5,7 +5,10 @@ category: ia
 categoryLabel: Inteligencia Artificial
 date: 2026-12-20
 dateLabel: 20 dic 2026
+image: "/img/opencode-escritorio-steampunk.webp"
+imageAlt: "Portátil con el logo de OpenCode sobre un escritorio steampunk con lámparas de bombilla, engranajes y libros antiguos (imagen generada por IA)"
 tags: ["OpenCode", "IA", "agentes", "Skills"]
+featured: true
 ---
 
 Cuando empiezas a personalizar OpenCode V2 te encuentras enseguida con dos piezas que se parecen bastante: los comandos y las Skills. Las dos son archivos Markdown, las dos guardan instrucciones para el agente y las dos sirven para no repetir lo mismo cada día. La duda de cuál usar en cada caso aparece rápido.

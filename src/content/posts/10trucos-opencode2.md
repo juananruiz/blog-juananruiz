@@ -5,7 +5,10 @@ category: ia
 categoryLabel: Inteligencia Artificial
 date: 2026-12-20
 dateLabel: 20 dic 2026
+image: "/img/opencode-escritorio-steampunk.webp"
+imageAlt: "Portátil con el logo de OpenCode sobre un escritorio steampunk con lámparas de bombilla, engranajes y libros antiguos (imagen generada por IA)"
 tags: ["OpenCode", "IA", "agentes", "terminal"]
+featured: true
 ---
 
 OpenCode es uno de esos programas que se usan durante semanas sin salir del chat. Escribes, el agente responde, toca archivos y ya está. Pero con la versión 2 hay un montón de cosas que se configuran con un par de archivos de texto y que cambian bastante la forma de trabajar.
