@@ -38,7 +38,7 @@ Para comprobar que lo tienes instalado, abre una terminal y escribe:
 
 ```bash
 node --version
-# Ejemplo de salida: v20.11.0
+# Ejemplo de salida: v26.15.1
 ```
 
 ## Instalación
@@ -53,10 +53,17 @@ Comprueba que se instaló correctamente:
 
 ```bash
 tsc --version
-# Ejemplo de salida: Version 5.4.5
+# Ejemplo de salida: Version 7.1.2
 ```
 
 > `tsc` es el compilador de TypeScript. Convierte tus archivos `.ts` en archivos `.js`.
+
+La instalación global es lo más cómodo para empezar. Pero la documentación oficial recomienda, a largo plazo, instalar TypeScript en cada proyecto, para que todo el equipo use siempre la misma versión:
+
+```bash
+npm install typescript --save-dev
+npx tsc --version
+```
 
 Si ya lo tienes instalado y necesitas actualizar de manera global para todos tus proyectos
 
@@ -311,4 +318,6 @@ Con esto tienes una base sólida para empezar. Cuando quieras ir más lejos, los
 - [Atareao - TypeScript desde cero](https://www.youtube.com/playlist?list=PL3lTiK2rXrUGz7UuMka8_V6PwF7cGj8vr)
 - [TypeScript Playground](https://www.typescriptlang.org/play) — prueba código en el navegador sin instalar nada
 - [Total TypeScript (Matt Pocock)](https://www.totaltypescript.com) — tutoriales visuales y progresivos - Esta parte es gratuita: https://www.totaltypescript.com/tutorials/beginners-typescript
+- [Matt Pocock - TypeScript Speedrun: Crash Course for Beginners
+](https://youtu.be/YmxwicpROps?si=rmT1i0-3BpimNCS9)
 
