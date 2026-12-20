@@ -318,6 +318,5 @@ Con esto tienes una base sólida para empezar. Cuando quieras ir más lejos, los
 - [Atareao - TypeScript desde cero](https://www.youtube.com/playlist?list=PL3lTiK2rXrUGz7UuMka8_V6PwF7cGj8vr)
 - [TypeScript Playground](https://www.typescriptlang.org/play) — prueba código en el navegador sin instalar nada
 - [Total TypeScript (Matt Pocock)](https://www.totaltypescript.com) — tutoriales visuales y progresivos - Esta parte es gratuita: https://www.totaltypescript.com/tutorials/beginners-typescript
-- [Matt Pocock - TypeScript Speedrun: Crash Course for Beginners
-](https://youtu.be/YmxwicpROps?si=rmT1i0-3BpimNCS9)
+- [Matt Pocock - TypeScript Speedrun: Crash Course for Beginners](https://youtu.be/YmxwicpROps?si=rmT1i0-3BpimNCS9)
 
