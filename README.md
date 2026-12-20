@@ -1,4 +1,4 @@
-# blog-astro-punk
+# blog-juananruiz
 
 Migración a Astro del blog personal de Juanan Ruiz. Conserva el diseño, las imágenes, las fuentes locales y las interacciones de la versión HTML estática.
 

@@ -1,4 +1,4 @@
-# blog-astro-punk
+# blog-juananruiz
 
 Blog personal de Juanan Ruiz. Astro 7, salida estática, contenido en español.
 
@@ -13,7 +13,7 @@ Campos obligatorios (el esquema está en `src/content.config.ts` y el build fall
 |---|---|
 | `title` | Título mostrado |
 | `description` | Resumen; sale en la portada y bajo el título |
-| `category` | Solo uno de: `programacion`, `reflexiones`, `proyectos`, `lecturas` |
+| `category` | Solo uno de: `programacion`, `reflexiones`, `proyectos`, `lecturas`, `ia` |
 | `categoryLabel` | La etiqueta visible ("Programación") |
 | `date` | Fecha real, sin comillas (`2026-08-10`) |
 | `dateLabel` | El texto que se ve ("10 ago 2026") |
